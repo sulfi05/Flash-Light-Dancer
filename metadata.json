@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Flash",
+  "description": "An interactive mobile flashlight blinker with AI-powered themes, emergency modes, and custom patterns.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
